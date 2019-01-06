@@ -16,7 +16,7 @@ Once you have filled in the necessary information, go to OctoPrint > Settings > 
 
 ## Customization
 
-To customize things like the notification text, you can use **values**. Unfortunately, IFTTT currently only supports 3 values in it's Webhooks service. To customize the values that are sent, you can edit the values of the values field in the settings. To use a property of the payload, prefix the name with a dot (`.`), otherwise, to send a plain string, prefix it with nothing or a colon (`:`). To include a value in your Applet, either type `{{ValueN}}` or click the Add Ingredient button.
+To customize things like the notification text, you can use **values**. Unfortunately, IFTTT currently only supports 3 values in it's Webhooks service. To customize the values that are sent, you can edit the values of the values field in the settings, using the syntax found [here](https://github.com/tjjfvi/OctoPrint-IFTTT/wiki/Value-syntax). 
 
 ## Available Events
 
