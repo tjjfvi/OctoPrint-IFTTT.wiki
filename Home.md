@@ -8,7 +8,7 @@ or manually using this URL:
     https://github.com/tjjfvi/OctoPrint-IFTTT/archive/master.zip
 
 
-Go to [IFTTT](https://ifttt.com), sign-up, go to the [Webhooks service](https://ifttt.com/maker_webhooks), and click Connect. Then click on the settings button and look for the URL. The part after the `/use/` is your **makerkey**; you will use this a little bit later.
+Go to [IFTTT](https://ifttt.com), sign-up, go to the [Webhooks service](https://ifttt.com/maker_webhooks), and click Connect. Then click `Documentation`. Look at the URL it sends you to; the part after the `/use/` is your **makerkey**, which you will use a little bit later.
 
 While we're at IFTTT, go to My Applets and click the New Applet button. For the trigger use Webhooks and enter `OctoPrint-PrintDone` in the Event Name field. The action can be anything you'd like; for right now, I'd recommend using Notifications (requires installing the IFTTT app) or SMS.
 
